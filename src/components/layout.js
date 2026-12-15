@@ -21,7 +21,7 @@ export const header = (routePath = '/') => `
   <header class="site-header" data-header>
     <div class="site-header__inner">
       <a class="brand" href="#/" aria-label="佳宜时光 · 回到首页">
-        <span class="brand__mark">${icon('clover')}</span>
+        <span class="brand__mark">${icon('logo')}</span>
         <span class="brand__text">
           <strong>佳宜时光</strong>
           <small>Joye's Golden Times</small>
@@ -58,7 +58,7 @@ export const footer = () => `
   <footer class="site-footer">
     <div class="site-footer__inner">
       <div class="site-footer__brand">
-        <span class="site-footer__mark">${icon('clover')}</span>
+        <span class="site-footer__mark">${icon('logo')}</span>
         <div>
           <strong>佳宜时光</strong>
           <p>一个五岁半的小女孩，和她的 35 个秋冬日子。</p>

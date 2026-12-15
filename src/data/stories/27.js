@@ -1,8 +1,8 @@
 export default {
   id: 27,
   title: '小寒：最冷的一天',
-  date: '2025-01-06',
-  age: '5 岁 8 个月',
+  date: '2026-01-05',
+  age: '5 岁 5 个月',
   chapter: 4,
   category: 'season',
   keywords: ['小寒', '最冷', '温度计', '姜茶', '泡脚'],

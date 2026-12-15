@@ -1,8 +1,8 @@
 export default {
   id: 21,
   title: '停电的晚上',
-  date: '2024-12-20',
-  age: '5 岁 8 个月',
+  date: '2025-12-20',
+  age: '5 岁 5 个月',
   chapter: 3,
   category: 'imagination',
   keywords: ['停电', '手电筒', '手影', '蜡烛', '一家人'],

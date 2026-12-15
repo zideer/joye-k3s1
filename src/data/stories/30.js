@@ -1,8 +1,8 @@
 export default {
   id: 30,
   title: '跳绳比赛：第一百下',
-  date: '2025-01-10',
-  age: '5 岁 8 个月',
+  date: '2026-01-10',
+  age: '5 岁 6 个月',
   chapter: 5,
   category: 'growth',
   keywords: ['跳绳比赛', '张申浦', '李文允', '一百下', '坚持'],

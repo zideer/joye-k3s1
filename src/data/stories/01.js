@@ -1,8 +1,8 @@
 export default {
   id: 1,
   title: '开学：三楼的风',
-  date: '2024-09-02',
-  age: '5 岁 4 个月',
+  date: '2025-09-02',
+  age: '5 岁 1 个月',
   chapter: 1,
   category: 'school',
   keywords: ['开学', '大班', '三楼', '米老师', '值日生'],

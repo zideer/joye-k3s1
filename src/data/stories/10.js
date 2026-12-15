@@ -1,8 +1,8 @@
 export default {
   id: 10,
   title: '霜降：柿子红了',
-  date: '2024-10-23',
-  age: '5 岁 6 个月',
+  date: '2025-10-23',
+  age: '5 岁 3 个月',
   chapter: 2,
   category: 'season',
   keywords: ['霜降', '柿子', '柿饼', '白霜', '奶奶'],

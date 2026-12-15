@@ -1,8 +1,8 @@
 export default {
   id: 24,
   title: '元旦演出：我当小主持人',
-  date: '2024-12-31',
-  age: '5 岁 8 个月',
+  date: '2025-12-31',
+  age: '5 岁 5 个月',
   chapter: 4,
   category: 'school',
   keywords: ['元旦', '主持人', '杨依鹿', '话筒', '幕布'],

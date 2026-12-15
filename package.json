@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "于佳宜的成长日记 · Joye's Little Big World — 幼儿园大班上学期 35 篇原创儿童成长故事",
+  "description": "佳宜时光 · Joye's Golden Times — 幼儿园大班上学期 35 篇原创儿童成长故事",
   "scripts": {
     "dev": "vite",
     "build": "node scripts/generate-sitemap.mjs && vite build",

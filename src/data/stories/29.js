@@ -1,8 +1,8 @@
 export default {
   id: 29,
   title: '奶奶的腊月大扫除',
-  date: '2025-01-09',
-  age: '5 岁 8 个月',
+  date: '2026-01-09',
+  age: '5 岁 5 个月',
   chapter: 5,
   category: 'family',
   keywords: ['大扫除', '奶奶', '旧东西', '灰尘', '过年'],

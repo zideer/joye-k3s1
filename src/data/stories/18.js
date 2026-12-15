@@ -1,8 +1,8 @@
 export default {
   id: 18,
   title: '绘本剧：我演一棵树',
-  date: '2024-12-10',
-  age: '5 岁 7 个月',
+  date: '2025-12-10',
+  age: '5 岁 5 个月',
   chapter: 3,
   category: 'school',
   keywords: ['绘本剧', '演一棵树', '李文允', '杨依鹿', '舞台'],

@@ -84,7 +84,7 @@ const faqs = [
   },
   {
     q: '为什么佳宜说话这么简单？',
-    a: '因为她才五岁多。这一册从五岁四个月写到五岁八个月，故事刻意保留了小小孩的短句、重复和具体想法：她会说“心里像被谁挖走了一块”，不会说“我懂得了时间的流逝”。这不是偷懒，而是这个系列最重要的真实感。'
+    a: '因为她才五岁多。这一册从五岁一个月写到五岁半，故事刻意保留了小小孩的短句、重复和具体想法：她会说“心里像被谁挖走了一块”，不会说“我懂得了时间的流逝”。这不是偷懒，而是这个系列最重要的真实感。'
   },
   {
     q: '豆豆是真的吗？',
@@ -94,7 +94,7 @@ const faqs = [
 
 export const aboutPage = {
   title: '关于我们',
-  description: '《于佳宜成长日记》的创作手记：星光国际幼儿园的世界观、创作原则、K3-S1 目录、十八学期计划，以及这个纯静态网站的制作方式。',
+  description: '《佳宜时光》的创作手记：星光国际幼儿园的世界观、创作原则、K3-S1 目录、十八学期计划，以及这个纯静态网站的制作方式。',
   render: () => `
     <div class="page page--about">
       <section class="about-hero">
@@ -102,7 +102,7 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个五岁半的小女孩，<br />走上了三楼。</h1>
-            <p class="about-hero__lead">《于佳宜成长日记》是一套原创中文儿童成长故事。第五册记录于佳宜在幼儿园大班上学期的 35 天：教室搬到了三楼，她第一次当升旗手，第一次演一棵树，掉了人生第一颗牙；家里，豆豆穿上了奶奶织的第一件小毛衣。</p>
+            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童成长故事。第五册记录于佳宜在幼儿园大班上学期的 35 天：教室搬到了三楼，她第一次当升旗手，第一次演一棵树，掉了人生第一颗牙；家里，豆豆穿上了奶奶织的第一件小毛衣。</p>
             <div class="about-hero__meta">
               <span>${icon('book')} K3-S1 · 35 篇</span>
               <span>${icon('user')} 5—6 岁 · 亲子共读</span>
@@ -130,7 +130,7 @@ export const aboutPage = {
             </article>
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clock')}</span>
-              <h3>2024—2025 学年 · 上学期</h3>
+              <h3>大班上学期</h3>
               <p>故事从九月二日的开学第一天开始，到一月十七日的散学结束。开学时梧桐叶刚刚泛黄，接着是中秋、秋游、霜降、立冬，再是冬至、元旦、腊八和小寒。日期、天气和衣物尽量连续，上一件小事会在下一周留下痕迹。</p>
             </article>
             <article class="worldview-card">
@@ -141,7 +141,7 @@ export const aboutPage = {
           </div>
           <blockquote class="about-quote">
             “我们想记录的不是一个孩子如何变得优秀，而是一个孩子如何慢慢学会站住，也慢慢认识自己。”
-            <cite>——《于佳宜成长日记》创作组</cite>
+            <cite>——《佳宜时光》创作组</cite>
           </blockquote>
         </section>
 
@@ -293,7 +293,7 @@ export const aboutPage = {
             <h2>${site.title}</h2>
             <p>${site.english} · ${site.semester} · ${site.semesterCode}</p>
             <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。人物图片为系列统一的原创设定图，故事插图仍在逐步补齐，不使用任何已有出版物的插图或角色形象。</p>
-            <span>© ${site.copyrightYear} Joye's Little Big World 创作组</span>
+            <span>© Joye's Golden Times 创作组</span>
           </div>
         </aside>
       </div>

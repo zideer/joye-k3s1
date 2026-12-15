@@ -1,8 +1,8 @@
 export default {
   id: 35,
   title: '寒假在门口',
-  date: '2025-01-17',
-  age: '5 岁 8 个月',
+  date: '2026-01-17',
+  age: '5 岁 6 个月',
   chapter: 5,
   category: 'emotion',
   keywords: ['散学', '寒假', '米老师', '再见', '二十一级台阶'],

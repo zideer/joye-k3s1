@@ -59,9 +59,8 @@ export const storyJsonLd = (story) => ({
   '@type': 'ShortStory',
   name: story.title,
   description: story.summary,
-  datePublished: story.date,
   inLanguage: 'zh-CN',
-  author: { '@type': 'Organization', name: "Joye's Little Big World 创作组" },
+  author: { '@type': 'Organization', name: "Joye's Golden Times 创作组" },
   isPartOf: {
     '@type': 'Book',
     name: `${site.title} · ${site.semester}`,

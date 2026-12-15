@@ -1,8 +1,8 @@
 export default {
   id: 15,
   title: '小雪：第一口白气',
-  date: '2024-11-22',
-  age: '5 岁 7 个月',
+  date: '2025-11-22',
+  age: '5 岁 4 个月',
   chapter: 3,
   category: 'season',
   keywords: ['小雪', '白气', '哈气', '奶奶', '萝卜干'],

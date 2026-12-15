@@ -15,7 +15,7 @@ export const formatDate = (iso) => {
   const [year, month, day] = String(iso).split('-').map(Number);
   if (!year || !month || !day) return iso;
   const date = new Date(year, month - 1, day);
-  return `${year}年${month}月${day}日 · ${WEEKDAYS[date.getDay()]}`;
+  return `${month}月${day}日 · ${WEEKDAYS[date.getDay()]}`;
 };
 
 export const shortDate = (iso) => {

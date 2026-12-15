@@ -1,8 +1,8 @@
 export default {
   id: 11,
   title: '立冬：一起包饺子',
-  date: '2024-11-07',
-  age: '5 岁 6 个月',
+  date: '2025-11-07',
+  age: '5 岁 3 个月',
   chapter: 2,
   category: 'family',
   keywords: ['立冬', '饺子', '奶奶', '杨依鹿', '花生'],

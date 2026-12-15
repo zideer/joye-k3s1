@@ -13,31 +13,24 @@ for (const file of files) {
   stories.push(module.default);
 }
 
-const latestDate = stories.map((story) => story.date).sort().at(-1);
 const escape = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 const urls = [
-  { loc: `${base}/`, priority: '1.0', changefreq: 'weekly', lastmod: latestDate },
-  { loc: `${base}/#/stories`, priority: '0.9', changefreq: 'weekly', lastmod: latestDate },
-  { loc: `${base}/#/characters`, priority: '0.7', changefreq: 'monthly', lastmod: latestDate },
-  { loc: `${base}/#/culture`, priority: '0.7', changefreq: 'monthly', lastmod: latestDate },
-  { loc: `${base}/#/doudou`, priority: '0.7', changefreq: 'monthly', lastmod: latestDate },
-  { loc: `${base}/#/about`, priority: '0.6', changefreq: 'monthly', lastmod: latestDate },
+  { loc: `${base}/`, priority: '1.0', changefreq: 'weekly' },
+  { loc: `${base}/#/stories`, priority: '0.9', changefreq: 'weekly' },
+  { loc: `${base}/#/characters`, priority: '0.7', changefreq: 'monthly' },
+  { loc: `${base}/#/culture`, priority: '0.7', changefreq: 'monthly' },
+  { loc: `${base}/#/doudou`, priority: '0.7', changefreq: 'monthly' },
+  { loc: `${base}/#/about`, priority: '0.6', changefreq: 'monthly' },
   ...chapters.map((chapter) => ({
     loc: `${base}/#/chapters/${chapter.id}`,
     priority: '0.8',
-    changefreq: 'monthly',
-    lastmod: stories
-      .filter((story) => story.chapter === chapter.id)
-      .map((story) => story.date)
-      .sort()
-      .at(-1)
+    changefreq: 'monthly'
   })),
   ...stories.map((story) => ({
     loc: `${base}/#/stories/${story.id}`,
     priority: '0.7',
-    changefreq: 'yearly',
-    lastmod: story.date
+    changefreq: 'yearly'
   }))
 ];
 
@@ -47,7 +40,6 @@ ${urls
   .map(
     (url) => `  <url>
     <loc>${escape(url.loc)}</loc>
-    <lastmod>${url.lastmod}</lastmod>
     <changefreq>${url.changefreq}</changefreq>
     <priority>${url.priority}</priority>
   </url>`

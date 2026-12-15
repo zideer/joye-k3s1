@@ -1,8 +1,8 @@
 export default {
   id: 13,
   title: '我的第一根跳绳',
-  date: '2024-11-14',
-  age: '5 岁 6 个月',
+  date: '2025-11-14',
+  age: '5 岁 4 个月',
   chapter: 2,
   category: 'growth',
   keywords: ['跳绳', '张申浦', '方嘉桐', '练习', '数到三'],

@@ -1,8 +1,8 @@
 export default {
   id: 19,
   title: '我的第一颗牙',
-  date: '2024-12-13',
-  age: '5 岁 7 个月',
+  date: '2025-12-12',
+  age: '5 岁 5 个月',
   chapter: 3,
   category: 'growth',
   keywords: ['掉牙', '乳牙', '杨依鹿', '拔牙', '长大'],

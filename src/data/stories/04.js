@@ -1,8 +1,8 @@
 export default {
   id: 4,
   title: '中秋：月亮是一只银碗',
-  date: '2024-09-17',
-  age: '5 岁 4 个月',
+  date: '2025-09-17',
+  age: '5 岁 2 个月',
   chapter: 1,
   category: 'family',
   keywords: ['中秋', '月亮', '桂花', '奶奶', '月饼'],

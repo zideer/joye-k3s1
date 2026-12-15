@@ -1,8 +1,8 @@
 export default {
   id: 31,
   title: '我给弟弟妹妹讲故事',
-  date: '2025-01-13',
-  age: '5 岁 8 个月',
+  date: '2026-01-12',
+  age: '5 岁 6 个月',
   chapter: 5,
   category: 'friendship',
   keywords: ['讲故事', '中一班', '弟弟妹妹', '李文允', '等一等'],

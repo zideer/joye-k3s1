@@ -1,8 +1,8 @@
 export default {
   id: 12,
   title: '消防演习：弯下腰，捂住鼻子',
-  date: '2024-11-08',
-  age: '5 岁 6 个月',
+  date: '2025-11-08',
+  age: '5 岁 3 个月',
   chapter: 2,
   category: 'school',
   keywords: ['消防演习', '警报', '湿毛巾', '张申浦', '逃生图'],

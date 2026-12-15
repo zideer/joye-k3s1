@@ -16,7 +16,7 @@ const placeholder = 'images/placeholder.svg';
 const hero = () => `
   <section class="hero">
     <div class="hero__text">
-      <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 大一班 · 2024—2025 学年上学期</p>
+      <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 大一班</p>
       <h1 class="hero__title">你好，大班！<br /><span class="hero__name">我是于佳宜。</span></h1>
       <p class="hero__subtitle">这个学期，我们的教室从二楼搬到了三楼。我第一次当升旗手，第一次演一棵树，第一次在台上握住话筒，也掉了人生第一颗牙。秋天长一寸，我就长一寸；冬天最冷的那天，我学会了一边泡脚，一边等春天。</p>
       <div class="hero__actions">
@@ -46,7 +46,7 @@ const hero = () => `
       <div class="hero__quote">
         ${icon('quote')}
         <p>“秋天长一寸，我也长一寸。”</p>
-        <span>—— 于佳宜，5 岁 4 个月</span>
+        <span>—— 于佳宜，5 岁 1 个月</span>
       </div>
     </div>
   </section>
@@ -56,10 +56,10 @@ const semesterIntro = () => `
   <section class="section semester-intro" id="semester">
     <p class="eyebrow"><span class="eyebrow__line"></span>这个学期</p>
     <h2>从“三楼的风”，到“寒假在门口”</h2>
-    <p class="semester-intro__lead">2024 年 9 月 2 日到 2025 年 1 月 17 日。开学时，梧桐叶刚刚开始泛黄；放假前，我在玻璃上哈气，用手指种下三棵看不见的树。中间隔着的，是 35 个普通又不太普通的日子。</p>
+    <p class="semester-intro__lead">9 月 2 日到 1 月 17 日。开学时，梧桐叶刚刚开始泛黄；放假前，我在玻璃上哈气，用手指种下三棵看不见的树。中间隔着的，是 35 个普通又不太普通的日子。</p>
     <div class="semester-intro__meta">
-      <div><span>时间</span><p>2024 年 9 月 — 2025 年 1 月</p></div>
-      <div><span>年龄</span><p>5 岁 4 个月 → 5 岁 8 个月</p></div>
+      <div><span>时间</span><p>9 月 — 1 月</p></div>
+      <div><span>年龄</span><p>5 岁 1 个月 → 5 岁 6 个月</p></div>
       <div><span>教室</span><p>从二楼搬到三楼 · 二十一级台阶</p></div>
       <div><span>大事件</span><p>第一次升旗 · 绘本剧 · 跳绳一百下 · 第一颗牙</p></div>
     </div>
@@ -78,7 +78,7 @@ const joyeIntro = () => {
       <div class="intro__grid">
         <figure class="intro__portrait">
           <img src="${asset(joye.image)}" alt="${escapeHTML(joye.alt)}" width="900" height="1200" loading="lazy" />
-          <figcaption>于佳宜 · Joye · 5 岁 4 个月 → 5 岁 8 个月</figcaption>
+          <figcaption>于佳宜 · Joye · 5 岁 1 个月 → 5 岁 6 个月</figcaption>
         </figure>
         <div class="intro__copy">
           <span class="tag" style="--tag-color:${joye.color};--tag-soft:${joye.soft}">${joye.badge}</span>
@@ -397,7 +397,7 @@ const grandpaFeature = () => {
           <p class="eyebrow"><span class="eyebrow__line"></span>爷爷的秋天</p>
           <h2>“你踩不住时间，可是你量得住它”</h2>
           <p>秋分那天，爷爷带着卷尺和粉笔来量我的影子，每隔半小时画一道线。那些线连起来，像一把斜斜的梯子。霜降他拎来一箱柿子，说“冷一冷，它才知道要甜”。小寒他煮一壶姜茶，说“冷是从脚底上来的”。</p>
-          <p>他把每一个节气都记在一个小本子上：晴，北风二级，佳宜五岁八个月。他说：“日子太快，不记就没了。”${escapeHTML(grandpa.description.split('。')[1] ?? '')}。</p>
+          <p>他把每一个节气都记在一个小本子上：晴，北风二级，佳宜五岁五个月。他说：“日子太快，不记就没了。”${escapeHTML(grandpa.description.split('。')[1] ?? '')}。</p>
           <div class="grandpa-feature__facts">
             <div><span>爷爷的装备</span><p>旧鸭舌帽 · 绿色小马扎 · 一根黄色卷尺 · 一个记节气的本子</p></div>
             <div><span>我们的约定</span><p>每个节气记一笔，明年今天再量一次影子</p></div>
@@ -468,22 +468,22 @@ const cultureFeature = () => {
 
 const entryTimeline = () => {
   const milestones = [
-    { date: '2024-09-02', title: '开学：三楼的风', text: '二十一级台阶，教室搬到了三楼。', href: '#/stories/1' },
-    { date: '2024-09-30', title: '第一次当升旗手', text: '国歌一句，拉一下。国旗到顶，风把它整个撑开。', href: '#/stories/6' },
-    { date: '2024-10-08', title: '国庆：一条会唱歌的街', text: '满街的红旗，爷爷说，那时候国庆只有一颗糖。', href: '#/stories/7' },
-    { date: '2024-10-18', title: '秋游：捡一袋秋天', text: '一片有洞的叶子，是“风的门”。', href: '#/stories/9' },
-    { date: '2024-11-14', title: '我的第一根跳绳', text: '绳子太长，甩起来总打在后脑勺上。', href: '#/stories/13' },
-    { date: '2024-12-10', title: '绘本剧：我演一棵树', text: '台词只有一句“沙沙沙”，我站了二十五分钟。', href: '#/stories/18' },
-    { date: '2024-12-13', title: '我的第一颗牙', text: '下牙扔屋顶，我试了三次才扔上去。', href: '#/stories/19' },
-    { date: '2024-12-31', title: '元旦演出：我当小主持人', text: '话筒哑了，我放下它，自己喊了出来。', href: '#/stories/24' },
-    { date: '2025-01-17', title: '寒假在门口', text: '米老师送了一包花种，春天种，夏天开。', href: '#/stories/35' }
+    { date: '2025-09-02', title: '开学：三楼的风', text: '二十一级台阶，教室搬到了三楼。', href: '#/stories/1' },
+    { date: '2025-09-29', title: '第一次当升旗手', text: '国歌一句，拉一下。国旗到顶，风把它整个撑开。', href: '#/stories/6' },
+    { date: '2025-10-08', title: '国庆：一条会唱歌的街', text: '满街的红旗，爷爷说，那时候国庆只有一颗糖。', href: '#/stories/7' },
+    { date: '2025-10-18', title: '秋游：捡一袋秋天', text: '一片有洞的叶子，是“风的门”。', href: '#/stories/9' },
+    { date: '2025-11-14', title: '我的第一根跳绳', text: '绳子太长，甩起来总打在后脑勺上。', href: '#/stories/13' },
+    { date: '2025-12-10', title: '绘本剧：我演一棵树', text: '台词只有一句“沙沙沙”，我站了二十五分钟。', href: '#/stories/18' },
+    { date: '2025-12-12', title: '我的第一颗牙', text: '下牙扔屋顶，我试了三次才扔上去。', href: '#/stories/19' },
+    { date: '2025-12-31', title: '元旦演出：我当小主持人', text: '话筒哑了，我放下它，自己喊了出来。', href: '#/stories/24' },
+    { date: '2026-01-17', title: '寒假在门口', text: '米老师送了一包花种，春天种，夏天开。', href: '#/stories/35' }
   ];
   return `
     <section class="section timeline-section">
       <div class="section-heading">
         <p class="eyebrow"><span class="eyebrow__line"></span>这个学期的时间线</p>
         <h2>从“三楼的风”，到“寒假在门口”</h2>
-        <p>一个五岁四个月的小孩，走过一个秋天和一个很冷的冬天。</p>
+        <p>一个五岁一个月的小孩，走过一个秋天和一个很冷的冬天。</p>
       </div>
       <ol class="timeline">
         ${milestones

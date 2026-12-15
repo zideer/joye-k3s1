@@ -1,8 +1,8 @@
 export default {
   id: 20,
   title: '豆豆穿上了小毛衣',
-  date: '2024-12-17',
-  age: '5 岁 8 个月',
+  date: '2025-12-17',
+  age: '5 岁 5 个月',
   chapter: 3,
   category: 'pets',
   keywords: ['豆豆', '小毛衣', '奶奶', '冬天', '一家人'],

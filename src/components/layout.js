@@ -20,11 +20,11 @@ export const isActive = (path, routePath) => {
 export const header = (routePath = '/') => `
   <header class="site-header" data-header>
     <div class="site-header__inner">
-      <a class="brand" href="#/" aria-label="于佳宜成长日记 · 回到首页">
+      <a class="brand" href="#/" aria-label="佳宜时光 · 回到首页">
         <span class="brand__mark">${icon('clover')}</span>
         <span class="brand__text">
-          <strong>于佳宜成长日记</strong>
-          <small>Joye's Little Big World</small>
+          <strong>佳宜时光</strong>
+          <small>Joye's Golden Times</small>
         </span>
       </a>
 
@@ -60,7 +60,7 @@ export const footer = () => `
       <div class="site-footer__brand">
         <span class="site-footer__mark">${icon('clover')}</span>
         <div>
-          <strong>于佳宜成长日记</strong>
+          <strong>佳宜时光</strong>
           <p>一个五岁半的小女孩，和她的 35 个秋冬日子。</p>
         </div>
       </div>
@@ -95,13 +95,13 @@ export const footer = () => `
         <div>
           <h2>这一册</h2>
           <span>幼儿园大班上学期 · K3-S1</span>
-          <span>2024 年 9 月 — 2025 年 1 月</span>
+          <span>9 月 — 1 月</span>
           <span>35 篇 · 5 个章节</span>
         </div>
       </div>
 
       <div class="site-footer__bottom">
-        <p>© 2025 Joye's Little Big World 创作组。本作品为原创虚构故事，人物、学校与事件均为创作，不模仿任何已有作品。</p>
+        <p>© Joye's Golden Times 创作组。本作品为原创虚构故事，人物、学校与事件均为创作，不模仿任何已有作品。</p>
         <p class="site-footer__note">${icon('sun')} 秋天长一寸，我也长一寸。</p>
       </div>
     </div>

@@ -1,8 +1,8 @@
 export default {
   id: 8,
   title: '重阳：一杯菊花茶',
-  date: '2024-10-11',
-  age: '5 岁 6 个月',
+  date: '2025-10-11',
+  age: '5 岁 3 个月',
   chapter: 2,
   category: 'culture',
   keywords: ['重阳节', '菊花茶', '奶奶', '重阳糕', '登高'],

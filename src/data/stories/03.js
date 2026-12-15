@@ -1,8 +1,8 @@
 export default {
   id: 3,
   title: '教师节的向日葵',
-  date: '2024-09-10',
-  age: '5 岁 4 个月',
+  date: '2025-09-10',
+  age: '5 岁 2 个月',
   chapter: 1,
   category: 'school',
   keywords: ['教师节', '向日葵', '手工', '米老师', '心意'],

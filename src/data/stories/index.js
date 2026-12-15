@@ -76,7 +76,8 @@ export const getRandomStory = (excludeId = null) => {
 };
 
 export const getStoryOfDay = (date = new Date()) => {
-  const start = new Date(2026, 0, 1);
+  const now = new Date();
+  const start = new Date(now.getFullYear(), 0, 1);
   const days = Math.floor((date - start) / 86400000);
   const index = ((days % stories.length) + stories.length) % stories.length;
   return stories[index];

@@ -1,8 +1,8 @@
 export default {
   id: 9,
   title: '秋游：捡一袋秋天',
-  date: '2024-10-18',
-  age: '5 岁 6 个月',
+  date: '2025-10-18',
+  age: '5 岁 3 个月',
   chapter: 2,
   category: 'friendship',
   keywords: ['秋游', '落叶', '小纸袋', '李文允', '方嘉桐'],

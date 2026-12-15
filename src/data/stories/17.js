@@ -1,8 +1,8 @@
 export default {
   id: 17,
   title: '大雪：窗上的冰花',
-  date: '2024-12-06',
-  age: '5 岁 7 个月',
+  date: '2025-12-07',
+  age: '5 岁 4 个月',
   chapter: 3,
   category: 'imagination',
   keywords: ['冰花', '大雪', '杜一菲', '玻璃', '画本'],

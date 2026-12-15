@@ -1,8 +1,8 @@
 export default {
   id: 2,
   title: '值日生表',
-  date: '2024-09-05',
-  age: '5 岁 4 个月',
+  date: '2025-09-05',
+  age: '5 岁 1 个月',
   chapter: 1,
   category: 'school',
   keywords: ['值日生', '浇花', '绿萝', '责任', '米老师'],

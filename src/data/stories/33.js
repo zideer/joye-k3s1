@@ -1,8 +1,8 @@
 export default {
   id: 33,
   title: '寒假计划单',
-  date: '2025-01-15',
-  age: '5 岁 8 个月',
+  date: '2026-01-15',
+  age: '5 岁 6 个月',
   chapter: 5,
   category: 'growth',
   keywords: ['寒假', '计划单', '爸爸', '打勾', '豆豆'],

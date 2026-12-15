@@ -1,8 +1,8 @@
 export default {
   id: 6,
   title: '第一次当升旗手',
-  date: '2024-09-30',
-  age: '5 岁 5 个月',
+  date: '2025-09-29',
+  age: '5 岁 2 个月',
   chapter: 1,
   category: 'growth',
   keywords: ['升旗手', '国歌', '国旗', '张申浦', '米老师'],

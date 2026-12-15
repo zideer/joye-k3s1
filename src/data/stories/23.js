@@ -1,8 +1,8 @@
 export default {
   id: 23,
   title: '等一场雪',
-  date: '2024-12-26',
-  age: '5 岁 8 个月',
+  date: '2025-12-26',
+  age: '5 岁 5 个月',
   chapter: 4,
   category: 'season',
   keywords: ['等雪', '温度计', '方嘉桐', '小冰粒', '豆豆'],

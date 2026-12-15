@@ -1,8 +1,8 @@
 export default {
   id: 26,
   title: '我会写自己的名字了',
-  date: '2025-01-03',
-  age: '5 岁 8 个月',
+  date: '2026-01-03',
+  age: '5 岁 5 个月',
   chapter: 4,
   category: 'growth',
   keywords: ['写名字', '田字格', '杜一菲', '米老师', '签名'],

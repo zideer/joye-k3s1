@@ -1,8 +1,8 @@
 export default {
   id: 28,
   title: '腊八：一锅慢慢熬的粥',
-  date: '2025-01-07',
-  age: '5 岁 8 个月',
+  date: '2026-01-07',
+  age: '5 岁 5 个月',
   chapter: 4,
   category: 'culture',
   keywords: ['腊八粥', '奶奶', '八样', '慢慢熬', '过年'],

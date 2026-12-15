@@ -1,8 +1,8 @@
 export default {
   id: 34,
   title: '年货街上的糖葫芦',
-  date: '2025-01-16',
-  age: '5 岁 8 个月',
+  date: '2026-01-16',
+  age: '5 岁 6 个月',
   chapter: 5,
   category: 'culture',
   keywords: ['年货', '糖葫芦', '老街', '爷爷', '过年'],

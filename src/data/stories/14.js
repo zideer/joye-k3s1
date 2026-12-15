@@ -1,8 +1,8 @@
 export default {
   id: 14,
   title: '教室里的小客人',
-  date: '2024-11-19',
-  age: '5 岁 6 个月',
+  date: '2025-11-19',
+  age: '5 岁 4 个月',
   chapter: 2,
   category: 'pets',
   keywords: ['仓鼠', '米粒', '自然角', '方嘉桐', '责任'],

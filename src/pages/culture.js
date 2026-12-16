@@ -11,7 +11,7 @@ const crafts = [
     id: 'zhongqiu',
     kicker: '中秋',
     title: '一块月饼，一只烧了耳朵的兔子灯',
-    image: placeholder,
+    image: 'images/scenes/craft-zhongqiu.webp',
     alt: '中秋的夜晚，阳台上摆着小桌和切开的月饼，佳宜提着一只纸做的兔子灯笼，一只长耳朵被蜡烛烧掉了一角，月亮又圆又低',
     stories: [4],
     lead: '中秋的月亮升得很低，像一只放在楼顶上的银碗。',
@@ -28,7 +28,7 @@ const crafts = [
     id: 'chongyang',
     kicker: '重阳',
     title: '一块重阳糕，一杯泡开的菊花茶',
-    image: placeholder,
+    image: 'images/scenes/craft-chongyang.webp',
     alt: '重阳的早晨，奶奶把切成菱形的重阳糕端上桌，每块上面插着一面红纸小旗，窗边坐着太奶奶，手里捧着一杯菊花茶',
     stories: [8],
     lead: '重阳的早上，奶奶把重阳糕从蒸笼里端出来，热气把窗玻璃糊白了一层。',
@@ -45,7 +45,7 @@ const crafts = [
     id: 'dongzhi',
     kicker: '冬至',
     title: '一碗汤圆，一粒花生，和一朵没涂完的梅花',
-    image: placeholder,
+    image: 'images/scenes/craft-dongzhi.webp',
     alt: '冬至的厨房，桌上摆着一盘大小不一的汤圆，佳宜手上还沾着糯米粉，墙上贴着一枝九朵梅花的九九消寒图',
     stories: [22],
     lead: '冬至那天，天黑得最早。奶奶说，冬至大如年。',
@@ -103,7 +103,7 @@ const solarSection = () => {
     <section class="section spring-feature" id="solar">
       <div class="spring-feature__grid">
         <figure class="spring-feature__image">
-          <img src="${asset(placeholder)}" alt="秋分的下午，小区楼下的砖地上，爷爷蹲着用卷尺和粉笔量佳宜的影子，佳宜在旁边举着一个小本子" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/autumn-equinox.webp')}" alt="秋分的下午，小区楼下的砖地上，爷爷蹲着用卷尺和粉笔量佳宜的影子，佳宜在旁边举着一个小本子" width="1024" height="768" loading="lazy" />
           <figcaption>${icon('sun')} 爷爷的节气小本子</figcaption>
         </figure>
         <div class="spring-feature__copy">
@@ -162,7 +162,7 @@ export const culturePage = {
             <a class="button button--primary" href="#/stories/4">从月亮开始 ${icon('arrowRight')}</a>
           </div>
           <figure class="special-hero__image">
-            <img src="${asset(placeholder)}" alt="中秋的夜晚，阳台上摆着小桌和切开的月饼，佳宜提着一只纸做的兔子灯笼，月亮又圆又低" width="1024" height="768" fetchpriority="high" />
+            <img src="${asset('images/scenes/craft-zhongqiu.webp')}" alt="中秋的夜晚，阳台上摆着小桌和切开的月饼，佳宜提着一只纸做的兔子灯笼，月亮又圆又低" width="1024" height="768" fetchpriority="high" />
             <figcaption>${icon('sparkle')} 一块月饼，一桌秋天</figcaption>
           </figure>
         </div>

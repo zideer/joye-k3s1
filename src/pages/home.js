@@ -39,7 +39,7 @@ const hero = () => `
 
     <div class="hero__visual">
       <div class="hero__image-wrap">
-        <img src="${asset(placeholder)}" alt="初秋早晨的幼儿园三楼走廊，佳宜背着姜黄色书包站在窗前，窗外梧桐叶刚开始发黄，米老师在教室门口招手" width="1792" height="1024" fetchpriority="high" />
+        <img src="${asset('images/hero/hero.webp')}" alt="初秋早晨的幼儿园三楼走廊，佳宜背着姜黄色书包站在窗前，窗外梧桐叶刚开始发黄，米老师在教室门口招手" width="1792" height="1024" fetchpriority="high" />
         <span class="hero__sticker hero__sticker--top">${icon('sun')} 大班上学期</span>
         <span class="hero__sticker hero__sticker--bottom">${icon('heart')} 教室搬到三楼</span>
       </div>
@@ -105,7 +105,7 @@ const joyeIntro = () => {
 const petFeature = () => `
   <section class="section special-feature" id="doudou">
     <div class="special-feature__banner">
-      <img src="${asset(placeholder)}" alt="冬天的楼下，一只穿橙红色手织小毛衣的白色卷毛泰迪狗站着，四条腿分得很开，尾巴轻轻摇" width="1536" height="1024" loading="lazy" />
+      <img src="${asset('images/scenes/doudou-sweater.webp')}" alt="冬天的楼下，一只穿橙红色手织小毛衣的白色卷毛泰迪狗站着，四条腿分得很开，尾巴轻轻摇" width="1536" height="1024" loading="lazy" />
       <div class="special-feature__banner-text">
         <span class="special-feature__badge">${icon('heart')} 贯穿全册 · 19 篇都有它</span>
         <h2>一只长大了的豆豆</h2>
@@ -356,7 +356,7 @@ const twoBigEvents = () => `
     <div class="mall-feature__grid">
       <article class="mall-card">
         <figure class="mall-card__image">
-          <img src="${asset(placeholder)}" alt="清晨的幼儿园操场，佳宜双手握着旗绳仰头看国旗，张申浦站得笔直敬礼，全班小朋友在下面排队" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/flag-raising.webp')}" alt="清晨的幼儿园操场，佳宜双手握着旗绳仰头看国旗，张申浦站得笔直敬礼，全班小朋友在下面排队" width="1024" height="768" loading="lazy" />
         </figure>
         <div class="mall-card__body">
           <span class="mall-card__label">${icon('star')} 第一次当升旗手</span>
@@ -367,7 +367,7 @@ const twoBigEvents = () => `
       </article>
       <article class="mall-card">
         <figure class="mall-card__image">
-          <img src="${asset(placeholder)}" alt="冬天的操场上，佳宜跳绳跳到脸红，张申浦举着手大声数数，李文允站得笔直认真地数，天已经快黑了" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/jump-rope.webp')}" alt="冬天的操场上，佳宜跳绳跳到脸红，张申浦举着手大声数数，李文允站得笔直认真地数，天已经快黑了" width="1024" height="768" loading="lazy" />
         </figure>
         <div class="mall-card__body">
           <span class="mall-card__label">${icon('heart')} 跳绳比赛</span>
@@ -390,7 +390,7 @@ const grandpaFeature = () => {
     <section class="section grandpa-feature" id="grandpa">
       <div class="grandpa-feature__grid">
         <figure class="grandpa-feature__visual">
-          <img src="${asset(placeholder)}" alt="秋天的傍晚，爷爷蹲在地上用卷尺量佳宜的影子，地上画着一道一道白色的粉笔线，豆豆蹲在旁边" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/shadow-measure.webp')}" alt="秋天的傍晚，爷爷蹲在地上用卷尺量佳宜的影子，地上画着一道一道白色的粉笔线，豆豆蹲在旁边" width="1024" height="768" loading="lazy" />
           <figcaption>${icon('leaf')} 爷爷的绿色小马扎</figcaption>
         </figure>
         <div class="grandpa-feature__copy">
@@ -413,7 +413,7 @@ const grandpaFeature = () => {
 const cultureFeature = () => {
   const items = [
     {
-      image: placeholder,
+      image: 'images/scenes/midautumn.webp',
       alt: '中秋夜的小区桂花树下，奶奶指着月亮说话，佳宜仰头看，桌上摆着月饼和一只兔子灯笼',
       kicker: '中秋',
       title: '月亮是一只银碗',
@@ -421,7 +421,7 @@ const cultureFeature = () => {
       href: '#/stories/4'
     },
     {
-      image: placeholder,
+      image: 'images/scenes/chongyang-tea.webp',
       alt: '傍晚的阳台上，佳宜双手端着一杯菊花茶递给奶奶，花盆里插着一面从重阳糕上拔下来的小彩旗',
       kicker: '重阳',
       title: '插了旗，就算登了高',
@@ -429,7 +429,7 @@ const cultureFeature = () => {
       href: '#/stories/8'
     },
     {
-      image: placeholder,
+      image: 'images/scenes/winter-solstice.webp',
       alt: '冬至傍晚的餐桌，一家人围着大盆搓汤圆，佳宜手心托着一个歪歪的汤圆，桌上撒着糯米粉',
       kicker: '冬至',
       title: '不圆的时候，吃一口甜的',

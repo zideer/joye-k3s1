@@ -9,7 +9,7 @@ const stops = [
     id: 'name',
     kicker: '第一站 · 名字',
     title: '两条像逗号的眉毛',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/doudou-name.webp',
     alt: '客厅的地板上，佳宜盘腿坐着，一只白色卷毛、身上有橙色斑块的小泰迪狗仰头看她，两条小眉毛像两个逗号',
     paragraphs: [
       '今年春天，妈妈从同事家抱回一只小狗。它只有一只鞋盒那么大，白色的卷毛上点缀着许多橙色的斑块，像有人把一小块一小块的橘子皮贴在了它身上。',
@@ -21,7 +21,7 @@ const stops = [
     id: 'moon',
     kicker: '第二站 · 中秋',
     title: '它闻了闻月饼，坐得笔直',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/doudou-moon.webp',
     alt: '中秋的夜晚，阳台的小桌上摆着切开的月饼，豆豆坐得笔直，鼻子凑近月饼闻，佳宜伸手护着盘子',
     paragraphs: [
       '中秋那晚，月饼切成小块摆在阳台上。豆豆坐得笔直，鼻子往前伸，一寸一寸地靠近，鼻尖都快碰到盘子边了。',
@@ -33,7 +33,7 @@ const stops = [
     id: 'sweater',
     kicker: '第三站 · 毛衣',
     title: '穿上毛衣，它就不会走路了',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/doudou-freeze.webp',
     alt: '冬天的客厅里，一只穿橙红色手织小毛衣的泰迪狗僵在原地，四条腿分得很开，佳宜蹲在它面前笑',
     paragraphs: [
       '天冷了，奶奶拆了一件旧毛衣，给豆豆织了第一件小毛衣。橙红色的，领口收得刚刚好，尾巴那里还留了一个洞。',
@@ -45,7 +45,7 @@ const stops = [
     id: 'dark',
     kicker: '第四站 · 停电',
     title: '停电的晚上，它对着墙叫',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/doudou-blackout.webp',
     alt: '停电的夜晚，客厅里只亮着一支手电筒，墙上有一只手的影子做成兔子，豆豆站在光里仰头看着墙，脖子伸得很长',
     paragraphs: [
       '停电的那个晚上，屋子里一下子黑透了。豆豆先是愣了一下，然后低低地叫了一声，不是凶，是有点怕。',
@@ -57,7 +57,7 @@ const stops = [
     id: 'winter',
     kicker: '第五站 · 寒假',
     title: '它在门口，等一个寒假',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/doudou-winter-door.webp',
     alt: '冬天的门口，豆豆坐在门内，身上穿着小毛衣，鼻子贴着门缝，门外是灰白的天空和光秃秃的树枝',
     paragraphs: [
       '放假那天，佳宜把书包放在地上，蹲下来和豆豆说了很久的话。它听不太懂，但一直坐着，把下巴搁在她的膝盖上。',
@@ -144,8 +144,8 @@ export const doudouPage = {
             <a class="button button--primary" href="#/stories/20">从它的第一件毛衣读起 ${icon('arrowRight')}</a>
           </div>
           <figure class="special-hero__image special-hero__image--wide">
-            <img src="${asset('images/placeholder.svg')}" alt="冬天的楼下，一只穿橙红色手织小毛衣的白色卷毛泰迪狗站着，四条腿分得很开，尾巴轻轻摇" width="1536" height="1024" fetchpriority="high" />
-            <figcaption>${icon('heart')} 豆豆 · 插画待补</figcaption>
+            <img src="${asset('images/scenes/doudou-sweater.webp')}" alt="冬天的楼下，一只穿橙红色手织小毛衣的白色卷毛泰迪狗站着，四条腿分得很开，尾巴轻轻摇" width="1536" height="1024" fetchpriority="high" />
+            <figcaption>${icon('heart')} 豆豆 · 一岁多的小泰迪</figcaption>
           </figure>
         </div>
       </section>
@@ -153,7 +153,7 @@ export const doudouPage = {
       <div class="page-shell page-shell--narrow">
         <section class="special-intro">
           <p class="special-intro__lead">一只小狗不会说话。它用鼻子闻，用尾巴摇，用一声很细的“嗯”告诉你它想下楼。</p>
-          <p>这个专题把它这一个秋冬的事收在一起：名字的来历、中秋那晚闻过的一块月饼、第一件不会走路的小毛衣、停电的晚上对着墙叫的两声，还有一个关于“咔”的约定。插图还没有画好，先把文字留在这里。</p>
+          <p>这个专题把它这一个秋冬的事收在一起：名字的来历、中秋那晚闻过的一块月饼、第一件不会走路的小毛衣、停电的晚上对着墙叫的两声，还有一个关于“咔”的约定。</p>
         </section>
 
         <div class="stop-list">

@@ -58,11 +58,11 @@ const placeholder = 'images/placeholder.svg';
 
 const sceneGallery = [
   { src: 'images/scenes/classroom.webp', label: '大一班的教室', note: '在三楼，窗台上摆着一排小植物和一只仓鼠笼，门边挂着值日牌' },
-  { src: placeholder, label: '豆豆的小窝', note: '客厅靠窗的角落，一只蓝色的垫子，和一件橙红色的小毛衣' },
-  { src: placeholder, label: '幼儿园的操场', note: '升旗台、跳绳的塑胶地，和一面被风吹得鼓起来的国旗' },
-  { src: placeholder, label: '深秋的小区', note: '砖地上的粉笔线、落了一层的梧桐叶，和爷爷的卷尺' },
-  { src: placeholder, label: '三楼的窗', note: '窗玻璃上的冰花，像一座会融化的森林' },
-  { src: placeholder, label: '腊月的家', note: '四点就亮起来的厨房灯、泡在盆里的八样豆子、晾在阳台上的萝卜干' }
+  { src: 'images/scenes/doudou-nest.webp', label: '豆豆的小窝', note: '客厅靠窗的角落，一只蓝色的垫子，和一件橙红色的小毛衣' },
+  { src: 'images/scenes/playground.webp', label: '幼儿园的操场', note: '升旗台、跳绳的塑胶地，和一面被风吹得鼓起来的国旗' },
+  { src: 'images/scenes/late-autumn.webp', label: '深秋的小区', note: '砖地上的粉笔线、落了一层的梧桐叶，和爷爷的卷尺' },
+  { src: 'images/scenes/frost-window.webp', label: '三楼的窗', note: '窗玻璃上的冰花，像一座会融化的森林' },
+  { src: 'images/scenes/twelfth-home.webp', label: '腊月的家', note: '四点就亮起来的厨房灯、泡在盆里的八样豆子、晾在阳台上的萝卜干' }
 ];
 
 const faqs = [
@@ -71,8 +71,8 @@ const faqs = [
     a: '这是一个计划跨越十八个学期的长期系列。目前完整创作、完整发布的是 K1-S1（小班上学期）、K1-S2（小班下学期）、K2-S1（中班上学期）、K2-S2（中班下学期）与 K3-S1（大班上学期），各 35 篇。其余学期只做世界观与时间线规划，不会用大纲、占位故事或重复内容冒充已经完成的正文。'
   },
   {
-    q: '为什么故事里的插图是空白的？',
-    a: '人物图片沿用了系列统一设定的角色图，故事场景插图还在陆续补画。没有画好的页面，宁可放一张注明“插图待补”的占位图，也不用不相干的图片凑数。等插图准备好，会按每一篇的画面说明逐张替换，正文与文字说明不会改动。'
+    q: '插图是怎么画出来的？',
+    a: '所有插图都是为本系列单独生成的原创画面：先按每个人物写出统一的外形设定，再按每一篇的画面说明逐张生成，风格保持温暖的水彩绘本感。人物、场景和道具尽量前后一致，画面里不出现任何文字、字母或水印。'
   },
   {
     q: '需要注册吗？会收集孩子的信息吗？',
@@ -230,8 +230,8 @@ export const aboutPage = {
             </div>
             <div class="site-facts__item">
               <span>${icon('sun')}</span>
-              <h3>插图慢慢补齐</h3>
-              <p>站内不引用任何外部图片链接。人物图沿用系列统一的角色设定图，故事场景插图一张一张补；没有准备好的画面，就用本地占位图，并为每一张写好替代文字。</p>
+              <h3>原创插图</h3>
+              <p>站内不引用任何外部图片链接。35 篇故事封面、章节封面、首页主图、人物设定图与专题场景图都已配齐；每张图都写好了替代文字，方便读屏与加载失败时阅读。</p>
             </div>
             <div class="site-facts__item">
               <span>${icon('leaf')}</span>
@@ -292,7 +292,7 @@ export const aboutPage = {
           <div>
             <h2>${site.title}</h2>
             <p>${site.english} · ${site.semester} · ${site.semesterCode}</p>
-            <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。人物图片为系列统一的原创设定图，故事插图仍在逐步补齐，不使用任何已有出版物的插图或角色形象。</p>
+            <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。人物图片与故事插图均为系列统一的原创 AI 生成画面，不使用任何已有出版物的插图或角色形象。</p>
             <span>© Joye's Golden Times 创作组</span>
           </div>
         </aside>

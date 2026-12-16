@@ -41,7 +41,7 @@ ${prompt}
 
 const content = `# K3-S1 故事插图清单
 
-这一册的故事插图尚未绘制。35 篇故事的 \`cover.src\` 均为空，页面统一显示 \`images/placeholder.svg\`；下面的画面说明与英文提示词都写在每篇故事模块里，可以直接交给支持生图的工具。
+35 篇故事的插图均已完成：源图为 \`raw-images/generated/story-NN.png\`，压缩后的成图在 \`public/images/stories/NN.webp\`，已写入各篇的 \`cover.src\`。下面的画面说明与英文提示词继续保留，便于后续重绘或调整。
 
 补图流程：
 

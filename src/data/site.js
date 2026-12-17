@@ -15,7 +15,7 @@ export const site = {
   repoName: 'joye-k3s1',
   ageRange: '5—6 岁 · 亲子共读',
   theme: '秋天长一寸，我也长一寸。',
-  motto: '你好，大班！我是于佳宜。'
+  motto: '三楼的风，吹过一棵小树。'
 };
 
 const stagePlan = [

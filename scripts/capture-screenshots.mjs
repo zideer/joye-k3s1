@@ -1,7 +1,7 @@
 import { chromium } from 'playwright-core';
 import { mkdir } from 'node:fs/promises';
 
-const base = 'http://localhost:4176/joye-k2s1/';
+const base = 'http://localhost:4178/joye-k3s1/';
 const outDir = 'docs/screenshots';
 await mkdir(outDir, { recursive: true });
 
